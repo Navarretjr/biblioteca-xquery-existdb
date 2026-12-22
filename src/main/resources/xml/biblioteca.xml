@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca>
+    <libros>
+        <libro id="L001">
+            <titulo>El hobbit</titulo>
+            <autor>J. R. R. Tolkien</autor>
+            <genero>Fantasia</genero>
+            <disponible>si</disponible>
+        </libro>
+        <libro id="L002">
+            <titulo>1984</titulo>
+            <autor>George Orwell</autor>
+            <genero>Distopia</genero>
+            <disponible>no</disponible>
+        </libro>
+        <libro id="L003">
+            <titulo>Clean Code</titulo>
+            <autor>Robert C. Martin</autor>
+            <genero>Programacion</genero>
+            <disponible>si</disponible>
+        </libro>
+        <libro id="L004">
+            <titulo>La historia interminable</titulo>
+            <autor>Michael Ende</autor>
+            <genero>Fantasia</genero>
+            <disponible>si</disponible>
+        </libro>
+    </libros>
+</biblioteca>
